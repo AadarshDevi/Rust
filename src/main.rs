@@ -16,10 +16,9 @@ fn main() {
     // comment
     let mut guess = String::new();
 
-// Create new project with cargo: `cargo new hello_cargo`
-// project name has to be in snake case
-// cargo: it is rust's version of maven
-// `cargo init` to an existing rust project to make it use cargo
+    std::io::stdin()
+        .read_line(&mut guess)
+        .expect("Unable to read line");
 
 // Build a cargo project; cargo build
 // Run a cargo project: target/debug/<executable>
