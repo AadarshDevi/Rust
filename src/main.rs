@@ -18,3 +18,6 @@ fn main() {
 // project name has to be in snake case
 // cargo: it is rust's version of maven
 // `cargo init` to an existing rust project to make it use cargo
+
+// Build a cargo project; cargo build
+// Run a cargo project: target/debug/<executable>
