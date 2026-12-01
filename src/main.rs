@@ -16,3 +16,4 @@ fn main() {
 
 // Create new project with cargo: `cargo new hello_cargo`
 // project name has to be in snake case
+// cargo: it is rust's version of maven
