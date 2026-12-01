@@ -41,3 +41,8 @@ let mut guess = String::new();
 
 ## Getting User Input
 
+```rust
+    io::stdin()
+.read_line( & mut guess)
+.expect("Unable to read line");
+```
