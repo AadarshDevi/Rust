@@ -39,4 +39,5 @@ let mut guess = String::new();
 4. `String` type of the var
 5. `String::new()` creates a new empty string
 
+## Getting User Input
 
