@@ -1,13 +1,3 @@
-// main function like:
-// - C/C++: int main()
-// - Java: class Main { public static void main(String args) }
-
-// compilation: rustc .\main.rs
-// - rustc: rust compiler
-// - .\main.rs: Rust file aka the start file in a rust project
-
-// Run executable: .\main
-
 fn main() {
     println!("Guessing the Number!");
 
