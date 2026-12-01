@@ -21,7 +21,7 @@ fn main() {
 
 ## Using IO Lib
 
-Using the input and output library from the rust std lib.
+Using the input and output library from rust std lib.
 
 ```rust
 use std::io;
