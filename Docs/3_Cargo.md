@@ -45,6 +45,13 @@ cargo check
 cargo run
 ```
 
+This is an alias for:
+
+```powershell
+cargo build # (also does cargo check)
+target/build/<project_name>
+```
+
 ## Cargo Files
 
 ### Cargo.toml
