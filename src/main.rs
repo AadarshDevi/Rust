@@ -12,6 +12,7 @@ fn main() {
     // the "!" is used to all a rust macro
     // for a fn, we don't have it
     println!("Hello, world!");
+    println!("Welcome to the Rust programming language!");
 }
 
 // Create new project with cargo: `cargo new hello_cargo`
