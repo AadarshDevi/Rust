@@ -53,6 +53,12 @@ cargo build # (also does cargo check)
 target/build/<project_name>
 ```
 
+### Building with Optimizations
+
+```powershell
+cargo build --release
+```
+
 ## Cargo Files
 
 ### Cargo.toml
