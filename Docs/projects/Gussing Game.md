@@ -46,3 +46,8 @@ io::stdin()
 .read_line( & mut guess)
 .expect("Unable to read line");
 ```
+
+1. `io::stdin()` Allows us to get user input from std input
+2. `.read_line(&mut guess)` appends the user input to guess instead of overriding it. guess is passed in as an arg for
+   the dest for the input. `&` means reference to the var making guess, not have duplicate values.
+3. `.expect("Unable to read line");` If the `Result` is `Err` then this executes
