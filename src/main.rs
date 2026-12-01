@@ -6,7 +6,7 @@ fn main() {
     // comment
     let mut guess = String::new();
 
-    std::io::stdin()
+    io::stdin()
         .read_line(&mut guess)
         .expect("Unable to read line");
 
