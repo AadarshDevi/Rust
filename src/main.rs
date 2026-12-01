@@ -20,5 +20,5 @@ fn main() {
         .read_line(&mut guess)
         .expect("Unable to read line");
 
-// Build a cargo project; cargo build
-// Run a cargo project: target/debug/<executable>
+    println!("You guessed: {guess}");
+}
