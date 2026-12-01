@@ -34,7 +34,7 @@ target/debug/<project_name>
 ## Checking for Errors
 
 A command checking if there are errors in the project. Checking for errors is faster than trying to build the entire
-thing while checking for errors.
+thing while checking for errors. This will not generate a binary.
 
 ```powershell
 cargo check
