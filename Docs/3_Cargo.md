@@ -31,6 +31,14 @@ Output executable is placed in:
 target/debug/<project_name>
 ```
 
+## Checking for Errors
+
+A command checking if there are errors in the project.
+
+```powershell
+cargo check
+```
+
 ## Build and Run Project
 
 ```powershell
